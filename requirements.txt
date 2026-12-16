@@ -1,0 +1,6 @@
+web3[tester]==7.16.0
+eth-tester==0.13.0b1
+py-evm==0.12.1b1
+py-solc-x==2.1.0
+pandas
+matplotlib

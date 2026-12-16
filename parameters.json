@@ -1,0 +1,21 @@
+{
+  "transaction_counts": [
+    10,
+    100,
+    500,
+    1000
+  ],
+  "repeats": 5,
+  "reward_divisor": 10,
+  "gas_limit": 200000,
+  "solidity": "0.8.24",
+  "sqlite": ":memory:",
+  "execution": "sequential",
+  "workload": [
+    "earn customer1 500",
+    "transfer customer1 customer2 10",
+    "redeem customer1 15",
+    "earn customer2 200",
+    "redeem customer2 5"
+  ]
+}
